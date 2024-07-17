@@ -1,8 +1,7 @@
-# [Add a User and Editing Team to Arizona.edu](https://app.tango.us/app/workflow/cae53839-7d92-4667-b13c-e5a82617cf68?utm_source=markdown&utm_medium=markdown&utm_campaign=workflow%20export%20links)
+# Add a User and Editing Team to Arizona.edu
 
 __Creation Date:__ Jul 17, 2024  
 __Created By:__ Dana Hertzberg  
-[View most recent version on Tango.us](https://app.tango.us/app/workflow/cae53839-7d92-4667-b13c-e5a82617cf68?utm_source=markdown&utm_medium=markdown&utm_campaign=workflow%20export%20links)
 
 
 
@@ -11,8 +10,7 @@ __Created By:__ Dana Hertzberg
 
 
 
-## [The University of Arizona](https://sctask51347-azs-arizonaedu.pantheonsite.io/?check_logged_in=1)
-
+## The University of Arizona
 
 ### 1. Click on Structure
 ![Step 1 screenshot](https://images.tango.us/workflows/cae53839-7d92-4667-b13c-e5a82617cf68/steps/edd6d7a6-6ad4-4220-941c-b661bc6c17df/d3e64faf-9941-40ae-b4d1-c0a4cd3447aa.png?crop=focalpoint&fit=crop&fp-x=0.1075&fp-y=0.0626&fp-z=2.6316&w=1200&border=2%2CF4F2F7&border-radius=8%2C8%2C8%2C8&border-radius-inner=8%2C8%2C8%2C8&blend-align=bottom&blend-mode=normal&blend-x=0&blend-w=1200&blend64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmstdjIucG5n&mark-x=213&mark-y=72&m64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL2JsYW5rLnBuZz9tYXNrPWNvcm5lcnMmYm9yZGVyPTQlMkNGRjc0NDImdz0yNTMmaD05NyZmaXQ9Y3JvcCZjb3JuZXItcmFkaXVzPTEw)
